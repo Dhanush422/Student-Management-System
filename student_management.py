@@ -351,4 +351,8 @@ def delete(id):
 # RUN APPLICATION
 if __name__ == "__main__":
     setup_database()
-    app.run(debug=True)
+    app.run(
+        host="0.0.0.0",
+        port=int(os.environ.get("PORT", 10000)),
+        debug=False
+    )
